@@ -4,14 +4,14 @@
 > `$ cd Reactivities`
 > `$ dotnet add sln`
 3. Create the following project.
-  1. Application - contain all business logic
-  `$ dotnet new classlib -n Application`
-  2. Domain - contain domain entities
-  `$ dotnet new classlib -n Domain`
-  3. Persistence - responsible for communicating with database
-  `$ dotnet new classlib -n Persistence`
-  4. API - web api
-  `$ dotnet new webapi -n API`
+> 1. Application - contain all business logic
+> > `$ dotnet new classlib -n Application`
+> 2. Domain - contain domain entities
+> > `$ dotnet new classlib -n Domain`
+> 3. Persistence - responsible for communicating with database
+> > `$ dotnet new classlib -n Persistence`
+> 4. API - web api
+> > `$ dotnet new webapi -n API`
 5. Add projects to solution file.
   `$ dotnet sln add .\Application\`
   `$ dotnet sln add .\Domain\`
