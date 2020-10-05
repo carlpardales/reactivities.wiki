@@ -6,11 +6,11 @@
 3. Create the following project.
 > * Application - contain all business logic
 > > `$ dotnet new classlib -n Application`
-> 2. Domain - contain domain entities
+> *  Domain - contain domain entities
 > > `$ dotnet new classlib -n Domain`
-> 3. Persistence - responsible for communicating with database
+> *  Persistence - responsible for communicating with database
 > > `$ dotnet new classlib -n Persistence`
-> 4. API - web api
+> *  API - web api
 > > `$ dotnet new webapi -n API`
 4. Add projects to solution file.
   `$ dotnet sln add .\Application\`
