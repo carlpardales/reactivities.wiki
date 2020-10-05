@@ -5,7 +5,8 @@
 $ cd Reactivities
 $ dotnet add sln
 ```
-3. Create the following project.
+3. Create the projects.
+To create class libraries, run `$ dotnet new classlib -n <project>`
 * Application - contain all business logic
 `$ dotnet new classlib -n Application`
 *  Domain - contain domain entities
