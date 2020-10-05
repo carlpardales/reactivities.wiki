@@ -1,1 +1,44 @@
-Test
+1. Create directory to store the solution
+`$ mkdir Reactivities`
+2. Go to the solution folder and create a solution file
+`$ cd Reactivities`
+`$ dotnet add sln`
+3. Create the following project.
+  1. Application - contain all business logic
+  `$ dotnet new classlib -n Application`
+  2. Domain - contain domain entities
+  `$ dotnet new classlib -n Domain`
+  3. Persistence - responsible for communicating with database
+  `$ dotnet new classlib -n Persistence`
+  4. API - web api
+  `$ dotnet new webapi -n API`
+5. Add projects to solution file.
+  `$ dotnet sln add .\Application\`
+  `$ dotnet sln add .\Domain\`
+  `$ dotnet sln add .\Persistence\`
+  `$ dotnet sln add .\API\`
+4. Setup project dependencies. Domain is the center of the applcation and has no dependencies
+  1. Application depends on Domain and Persistence
+  `$ cd Application`
+  `$ dotnet add reference ..\Domain\`
+  `$ dotnet add reference ..\Persistence\`
+  2. API depends on Application which will then have transitive dependency on the Domain
+  `$ cd ..\API`
+  `$ dotnet add reference ..\Reference\`
+  3. Persistence needs to work on entities so it depends on Domain
+  `$ cd ..\Persistence`
+  `$ dotnet add reference ..\Domain\`
+5. Go to solution folder and open VS Code.
+   `$ cd ..`
+   `$ Reactivities> code .`
+   Press yes on the notification to add missing requried assets to debug.
+
+### Creating React App
+1. In your solution folder, issue below command to create react app and switch to use npm and typescript
+   `npx create-react-app client-app --use-npm --typescript`
+   2. Run you React application
+   `$ cd client-app`
+   `$ npm start`
+   3. Install Axios to fetch data fom API.
+   `$ npm install axios`
+   4. Add [Semantic UI](https://react.semantic-ui.com/usage) as CSS framework.
