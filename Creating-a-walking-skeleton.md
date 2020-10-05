@@ -1,7 +1,7 @@
 1. Create directory to store the solution
 > `$ mkdir Reactivities`
 2. Go to the solution folder and create a solution file
-> ```
+```
 $ cd Reactivities
 $ dotnet add sln
 ```
