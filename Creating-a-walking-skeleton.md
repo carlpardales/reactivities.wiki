@@ -24,7 +24,8 @@ $ dotnet sln add .\API\
 5. Setup project dependencies. 
 > * Domain is the center of the application and has no dependencies
 > * Application depends on Domain and Persistence
-> > ```
+> > 
+```
 $ cd Application
 $ dotnet add reference ..\Domain\
 $ dotnet add reference ..\Persistence\
@@ -35,7 +36,8 @@ $ cd ..\API
 $ dotnet add reference ..\Reference\
 ```
 > * Persistence needs to work on entities so it depends on Domain
-> > ```
+> > 
+```
 $ cd ..\Persistence
 $ dotnet add reference ..\Domain\
 ```
