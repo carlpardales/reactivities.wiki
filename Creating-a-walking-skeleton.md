@@ -35,7 +35,7 @@
 
 ### Creating React App
 1. In your solution folder, issue below command to create react app and switch to use npm and typescript
-> `npx create-react-app client-app --use-npm --typescript`
+> `$ npx create-react-app client-app --use-npm --typescript`
 2. Run you React application
 `$ cd client-app`
 `$ npm start`
