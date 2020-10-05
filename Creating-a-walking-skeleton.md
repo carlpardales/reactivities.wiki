@@ -1,19 +1,19 @@
 1. Create directory to store the solution
-> `$ mkdir Reactivities`
+`$ mkdir Reactivities`
 2. Go to the solution folder and create a solution file
 ```
 $ cd Reactivities
 $ dotnet add sln
 ```
 3. Create the following project.
-> * Application - contain all business logic
-> > `$ dotnet new classlib -n Application`
-> *  Domain - contain domain entities
-> > `$ dotnet new classlib -n Domain`
-> *  Persistence - responsible for communicating with database
-> > `$ dotnet new classlib -n Persistence`
-> *  API - web api
-> > `$ dotnet new webapi -n API`
+* Application - contain all business logic
+`$ dotnet new classlib -n Application`
+*  Domain - contain domain entities
+`$ dotnet new classlib -n Domain`
+*  Persistence - responsible for communicating with database
+`$ dotnet new classlib -n Persistence`
+*  API - web api
+`$ dotnet new webapi -n API`
 4. Add projects to solution file.
 ```powershell
 $ dotnet sln add .\Application\
