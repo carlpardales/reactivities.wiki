@@ -1,8 +1,8 @@
 1. Create directory to store the solution
-`$ mkdir Reactivities`
+> `$ mkdir Reactivities`
 2. Go to the solution folder and create a solution file
-`$ cd Reactivities`
-`$ dotnet add sln`
+> `$ cd Reactivities`
+> `$ dotnet add sln`
 3. Create the following project.
   1. Application - contain all business logic
   `$ dotnet new classlib -n Application`
