@@ -13,25 +13,26 @@
 > *  API - web api
 > > `$ dotnet new webapi -n API`
 4. Add projects to solution file.
-  `$ dotnet sln add .\Application\`
-  `$ dotnet sln add .\Domain\`
-  `$ dotnet sln add .\Persistence\`
-  `$ dotnet sln add .\API\`
-4. Setup project dependencies. Domain is the center of the applcation and has no dependencies
-  1. Application depends on Domain and Persistence
-  `$ cd Application`
-  `$ dotnet add reference ..\Domain\`
-  `$ dotnet add reference ..\Persistence\`
-  2. API depends on Application which will then have transitive dependency on the Domain
-  `$ cd ..\API`
-  `$ dotnet add reference ..\Reference\`
-  3. Persistence needs to work on entities so it depends on Domain
-  `$ cd ..\Persistence`
-  `$ dotnet add reference ..\Domain\`
-5. Go to solution folder and open VS Code.
-   `$ cd ..`
-   `$ Reactivities> code .`
-   Press yes on the notification to add missing requried assets to debug.
+> `$ dotnet sln add .\Application\`
+> `$ dotnet sln add .\Domain\`
+> `$ dotnet sln add .\Persistence\`
+> `$ dotnet sln add .\API\`
+5. Setup project dependencies. 
+> * Domain is the center of the application and has no dependencies
+> * Application depends on Domain and Persistence
+> > `$ cd Application`
+> > `$ dotnet add reference ..\Domain\`
+> > `$ dotnet add reference ..\Persistence\`
+> * API depends on Application which will then have transitive dependency on the Domain
+> > `$ cd ..\API`
+> > `$ dotnet add reference ..\Reference\`
+> * Persistence needs to work on entities so it depends on Domain
+> > `$ cd ..\Persistence`
+> > `$ dotnet add reference ..\Domain\`
+6. Go to solution folder and open VS Code.
+`$ cd ..`
+`$ Reactivities> code .`
+Press yes on the notification to add missing required assets to debug.
 
 ### Creating React App
 1. In your solution folder, issue below command to create react app and switch to use npm and typescript
