@@ -22,8 +22,8 @@ $ dotnet sln add .\Persistence\
 $ dotnet sln add .\API\
 ```
 5. Setup project dependencies. 
-> * Domain is the center of the application and has no dependencies
-> * Application depends on Domain and Persistence
+* Domain is the center of the application and has no dependencies
+* Application depends on Domain and Persistence
 > > 
 ```
 $ cd Application
