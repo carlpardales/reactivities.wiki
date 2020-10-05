@@ -36,9 +36,9 @@
 ### Creating React App
 1. In your solution folder, issue below command to create react app and switch to use npm and typescript
    `npx create-react-app client-app --use-npm --typescript`
-   2. Run you React application
+2. Run you React application
    `$ cd client-app`
    `$ npm start`
-   3. Install Axios to fetch data fom API.
+3. Install Axios to fetch data fom API.
    `$ npm install axios`
-   4. Add [Semantic UI](https://react.semantic-ui.com/usage) as CSS framework.
+4. Add [Semantic UI](https://react.semantic-ui.com/usage) as CSS framework.
