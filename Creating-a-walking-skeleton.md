@@ -13,7 +13,7 @@
 > *  API - web api
 > > `$ dotnet new webapi -n API`
 4. Add projects to solution file.
-> `
+`
 $ dotnet sln add .\Application\
 $ dotnet sln add .\Domain\
 $ dotnet sln add .\Persistence\
