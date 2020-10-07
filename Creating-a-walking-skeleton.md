@@ -78,7 +78,7 @@
 ### Dropping database.
 **WARNING!** This will reset db to the seed data
 
-   `Reactivities$ dotnet ef drop database -p .\Persistence\ -s .\API\`
+   `Reactivities$ dotnet ef database drop -p .\Persistence\ -s .\API\`
 
 
 ## Creating React App Front End
