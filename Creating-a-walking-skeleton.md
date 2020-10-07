@@ -75,6 +75,12 @@
     `$ dotnet ef migrations add SeedValues -p .\Persistence\ -s .\API\`
 
 
+### Dropping database.
+**WARNING!** This will reset db to the seed data
+
+   `Reactivities$ dotnet ef drop database -p .\Persistence\ -s .\API\`
+
+
 ## Creating React App Front End
 1. In your solution folder, issue below command to create react app and switch to use npm and typescript
 
